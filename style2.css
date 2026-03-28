@@ -1,0 +1,21 @@
+.heading{
+    color: blue;
+    background-color: yellow;
+}
+
+body{
+    background-color: pink;
+}
+
+button{
+    background-color: blue;
+}
+
+.my-class{
+    color: red;
+
+}
+
+.new-class{
+color: green;
+}
